@@ -6,10 +6,10 @@
 
 **Observe. Inspect. Interpret. Document. Validate.**
 
-[![Live Demo](https://img.shields.io/badge/OPEN-LIVE%20DEMO-00cfc8?style=for-the-badge&logo=githubpages&logoColor=06131b)](https://u19725505-star.github.io/DroneGuard/)
-[![Judge Guide](https://img.shields.io/badge/JUDGE-WALKTHROUGH-102a38?style=for-the-badge&logo=readthedocs&logoColor=7cffbd)](JUDGE_GUIDE.md)
-[![Submission Draft](https://img.shields.io/badge/DEVPOST-SUBMISSION-172f3c?style=for-the-badge&logo=devpost&logoColor=ffffff)](DEVPOST_SUBMISSION.md)
-[![License: MIT](https://img.shields.io/badge/License-MIT-7cffbd?style=for-the-badge)](LICENSE)
+[Live Demo](https://u19725505-star.github.io/DroneGuard/)
+[Judge Guide](JUDGE_GUIDE.md)
+[Submission Draft](DEVPOST_SUBMISSION.md)
+[License: MIT](LICENSE)
 
 **HTCJ × PROOF Aviation Futures Challenge** · Submission period concluded · AI + Flight Intelligence · Autonomy + Advanced Air Mobility
 
@@ -131,7 +131,6 @@ DroneGuard/
 ├── web/
 │   └── index.html                 # Dashboard source published by Pages
 ├── assets/
-│   └── droneguard-banner.svg      # Repository hero artwork (not embedded here)
 ├── scripts/
 │   └── telemetry_probe.py         # Read-only local MAVLink probe scaffold
 ├── worlds/
