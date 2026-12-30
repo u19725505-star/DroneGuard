@@ -1,7 +1,5 @@
 <div align="center">
 
-![DroneGuard mission intelligence banner](assets/droneguard-banner.svg)
-
 # DRONEGUARD
 
 ### A JARVIS-inspired mission console for drone operations
@@ -65,21 +63,25 @@ The prototype is intentionally simulation-first. It does not make flight decisio
 
 ## How the concept works
 
-The diagram below shows the **intended operator workflow**, not a claim that a live telemetry or AI pipeline is already integrated.
+The workflow below shows the **intended operator process**, not a claim that a live telemetry or AI pipeline is already integrated.
 
-```mermaid
-flowchart LR
-    A["Mission context"] --> B["Inspect signals"]
-    B --> C["Review synthetic alert"]
-    C --> D["Organize evidence"]
-    D --> E["Define validation step"]
-    E -. "future controlled testing" .-> F["PX4 SITL / Gazebo"]
-    style A fill:#0b2633,stroke:#36d8d0,color:#eaffff
-    style B fill:#0b2633,stroke:#36d8d0,color:#eaffff
-    style C fill:#332616,stroke:#ffca72,color:#fff4db
-    style D fill:#0b2633,stroke:#36d8d0,color:#eaffff
-    style E fill:#103326,stroke:#7cffbd,color:#eafff4
-    style F fill:#202b35,stroke:#8ba6b2,color:#eaf8ff
+```text
+Mission context
+      |
+      v
+Inspect signals
+      |
+      v
+Review synthetic alert
+      |
+      v
+Organize evidence
+      |
+      v
+Define validation step
+      |
+      v
+Future controlled testing: PX4 SITL / Gazebo
 ```
 
 <details>
@@ -129,7 +131,7 @@ DroneGuard/
 ├── web/
 │   └── index.html                 # Dashboard source published by Pages
 ├── assets/
-│   └── droneguard-banner.svg      # Repository hero artwork
+│   └── droneguard-banner.svg      # Repository hero artwork (not embedded here)
 ├── scripts/
 │   └── telemetry_probe.py         # Read-only local MAVLink probe scaffold
 ├── worlds/
