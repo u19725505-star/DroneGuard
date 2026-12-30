@@ -13,7 +13,7 @@
 [![Submission Draft](https://img.shields.io/badge/DEVPOST-SUBMISSION-172f3c?style=for-the-badge&logo=devpost&logoColor=ffffff)](DEVPOST_SUBMISSION.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-7cffbd?style=for-the-badge)](LICENSE)
 
-**HTCJ × PROOF Aviation Futures Challenge** · AI + Flight Intelligence · Autonomy + Advanced Air Mobility
+**HTCJ × PROOF Aviation Futures Challenge** · Submission period concluded · AI + Flight Intelligence · Autonomy + Advanced Air Mobility
 
 </div>
 
@@ -199,16 +199,9 @@ The probe is intended to print received state only; it sends no arm, takeoff, mi
 - **No false detections:** synthetic alerts do not establish that a real person, thermal target, infrastructure fault, or emergency was detected.
 - **No certification claim:** any future field test needs appropriate engineering, aviation, privacy/security, and regulatory review.
 
-## Roadmap — proof before promises
+## Challenge status
 
-- [x] Publish the interactive dashboard on GitHub Pages.
-- [x] Document the prototype's evidence boundaries.
-- [x] Add judge walkthrough and submission draft.
-- [ ] Record a concise screen walkthrough of the live website.
-- [ ] Reproduce and document a supported PX4 SITL + Gazebo baseline.
-- [ ] Validate and record the custom scene with visible simulated aircraft movement.
-- [ ] Evaluate the mission-review workflow with UAS operators.
-- [ ] Consider a safe, read-only simulator data bridge only after the baseline is reproducible.
+The **HTCJ × PROOF Aviation Futures Challenge submission deadline has passed**. This repository is preserved as the project record, including the publicly accessible prototype, judge walkthrough, and submission materials. The live demo remains available for review, but its capabilities and evidence boundaries are unchanged: it is a simulation-first browser prototype, not a validated flight system.
 
 ## Challenge fit
 
