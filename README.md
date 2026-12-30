@@ -6,10 +6,10 @@
 
 **Observe. Inspect. Interpret. Document. Validate.**
 
-[Live Demo](https://u19725505-star.github.io/DroneGuard/)
-[Judge Guide](JUDGE_GUIDE.md)
-[Submission Draft](DEVPOST_SUBMISSION.md)
-[License: MIT](LICENSE)
+[![Live Demo](https://img.shields.io/badge/OPEN-LIVE_DEMO-00cfc8?style=for-the-badge&logo=githubpages&logoColor=06131b)](https://u19725505-star.github.io/DroneGuard/)
+[![Judge Guide](https://img.shields.io/badge/READ-JUDGE_GUIDE-102a38?style=for-the-badge&logo=readthedocs&logoColor=7cffbd)](JUDGE_GUIDE.md)
+[![Submission Draft](https://img.shields.io/badge/VIEW-SUBMISSION_DRAFT-172f3c?style=for-the-badge&logo=devpost&logoColor=ffffff)](DEVPOST_SUBMISSION.md)
+[![MIT License](https://img.shields.io/badge/LICENSE-MIT-7cffbd?style=for-the-badge&logo=opensourceinitiative&logoColor=06131b)](LICENSE)
 
 **HTCJ × PROOF Aviation Futures Challenge** · Submission period concluded · AI + Flight Intelligence · Autonomy + Advanced Air Mobility
 
